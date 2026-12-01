@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_-Kv_5EUjGaE",
+      "youtube_id": "-Kv_5EUjGaE",
+      "source": "youtube",
+      "title": "How Fossil Fuel Companies Keep Your Energy Costs High | Jon Powers | TED",
+      "url": "https://www.youtube.com/watch?v=-Kv_5EUjGaE",
+      "thumbnail": "https://i.ytimg.com/vi/-Kv_5EUjGaE/mqdefault.jpg",
+      "author": "TED",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "演讲思想",
+      "description": "Solar energy and storage are the fastest, cheapest ways to add electricity to the grid. So why are small towns across the US pausing or banning these projects? Clean energy entrepreneur Jon Powers shows how fossil fuel companies are waging disinformation campaigns at the local level — and calls for ",
+      "published": 1795968009,
+      "published_str": "2026-11-29",
+      "embed_id": "-Kv_5EUjGaE",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_Brps9S4SfYA",
       "youtube_id": "Brps9S4SfYA",
       "source": "youtube",
@@ -99,32 +124,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_1YlG1FeOqoQ",
-      "youtube_id": "1YlG1FeOqoQ",
-      "source": "youtube",
-      "title": "How to Make Friends (and Keep Them) | Sheridan Voysey | TED",
-      "url": "https://www.youtube.com/watch?v=1YlG1FeOqoQ",
-      "thumbnail": "https://i.ytimg.com/vi/1YlG1FeOqoQ/mqdefault.jpg",
-      "author": "TED",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "演讲思想",
-      "description": "Who could you call at 2am when everything’s gone wrong? Friendship expert Sheridan Voysey believes we’re in a friendship recession, with many of us forgetting how to foster meaningful relationships. He explores three hidden barriers keeping us apart, why it feels harder to make friends as an adult —",
-      "published": 1795708804,
-      "published_str": "2026-11-26",
-      "embed_id": "1YlG1FeOqoQ",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1795842189.8871906
+  "_ts": 1796127879.383273
 }

@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_0yHz9pnYRmw",
+      "youtube_id": "0yHz9pnYRmw",
+      "source": "youtube",
+      "title": "YOU? CAN? SEE? EVERYTHING?",
+      "url": "https://www.youtube.com/watch?v=0yHz9pnYRmw",
+      "thumbnail": "https://i.ytimg.com/vi/0yHz9pnYRmw/mqdefault.jpg",
+      "author": "Nerdwriter1",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "创意设计",
+      "description": "Check out \"The Book\" here:  https://mdsh.io/nerdwriter\nUse code NERDWRITER for 10% off\n\nSUPPORT THE NERDWRITER ON PATREON: https://www.patreon.com/c/nerdwriter\n\n0:00 YOU CAN\n4:02 Ad\n5:25 SEE EVERYTHING\n\nMUSIC (via Epidemic Sound)\n\nFeeling New - Max Anson\nTracker - Christoffer Moe Ditlevsen\nFeeling N",
+      "published": 1796045428,
+      "published_str": "2026-11-30",
+      "embed_id": "0yHz9pnYRmw",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_a2jlDGZJRBI",
       "youtube_id": "a2jlDGZJRBI",
       "source": "youtube",
@@ -99,32 +124,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_KWtfuHNaF8Q",
-      "youtube_id": "KWtfuHNaF8Q",
-      "source": "youtube",
-      "title": "Andor Gave Us One Of TV's Best Monologues",
-      "url": "https://www.youtube.com/watch?v=KWtfuHNaF8Q",
-      "thumbnail": "https://i.ytimg.com/vi/KWtfuHNaF8Q/mqdefault.jpg",
-      "author": "Nerdwriter1",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "创意设计",
-      "description": "Go to https://www.squarespace.com/nerdwriter for 10% off your first purchase.\nMY BOOK: https://amzn.to/3ymfQPV\n\nSOURCES\n\nhttps://screenrant.com/star-wars-andor-episode-10-pivotal-luthen-scene/\n\nMoovy TV Interview:\nhttps://youtu.be/GELqn8Enq_w?si=ZiEUxbvJbhrAGhTI\n\nhttps://www.cnet.com/culture/enterta",
-      "published": 1780062339,
-      "published_str": "2026-05-29",
-      "embed_id": "KWtfuHNaF8Q",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1795842192.2875736
+  "_ts": 1796127881.321383
 }

@@ -1,10 +1,35 @@
 {
   "videos": [
     {
+      "id": "youtube_J8P45fKIeOA",
+      "youtube_id": "J8P45fKIeOA",
+      "source": "youtube",
+      "title": "That Time Albert Einstein Invented a Refrigerator",
+      "url": "https://www.youtube.com/watch?v=J8P45fKIeOA",
+      "thumbnail": "https://i.ytimg.com/vi/J8P45fKIeOA/mqdefault.jpg",
+      "author": "SciShow",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "科学科普",
+      "description": "Sharpen your memory, math speed, and focus with Matiks, the mind sport. The first 100 people to sign up get 30% off the annual plan for Black Friday: https://lr.matiks.org/?offer=BLACKFRIDAY30&c=jjBjms\n\nAlbert Einstein is famous for stuff like reinventing gravity and our perception of spacetime. He ",
+      "published": 1796061633,
+      "published_str": "2026-11-30",
+      "embed_id": "J8P45fKIeOA",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_IAVZ8p_igiU",
       "youtube_id": "IAVZ8p_igiU",
       "source": "youtube",
-      "title": "Geologists Blame Everything on Theia",
+      "title": "Geology’s Weirdest Conspiracy Theory",
       "url": "https://www.youtube.com/watch?v=IAVZ8p_igiU",
       "thumbnail": "https://i.ytimg.com/vi/IAVZ8p_igiU/mqdefault.jpg",
       "author": "SciShow",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_QR-0rHweBfc",
-      "youtube_id": "QR-0rHweBfc",
-      "source": "youtube",
-      "title": "Do Reishi Mushrooms Really Treat Cancer?",
-      "url": "https://www.youtube.com/watch?v=QR-0rHweBfc",
-      "thumbnail": "https://i.ytimg.com/vi/QR-0rHweBfc/mqdefault.jpg",
-      "author": "SciShow",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "科学科普",
-      "description": "JMP offers a 30-day free trial for anyone, anywhere. Go to https://www.jmp.com/scishow\nto see the benefits of visual statistics for yourself. \n\nFor generations, Reishi mushrooms have been used to treat a variety of ailments. But a new line of research is testing their viability in the fight against ",
-      "published": 1774285200,
-      "published_str": "2026-03-23",
-      "embed_id": "QR-0rHweBfc",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1795842176.0575871
+  "_ts": 1796127867.0488129
 }

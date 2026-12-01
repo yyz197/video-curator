@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_t37bY9Ic7qM",
+      "youtube_id": "t37bY9Ic7qM",
+      "source": "youtube",
+      "title": "Why Maslow's Hierarchy Of Needs Matters",
+      "url": "https://www.youtube.com/watch?v=t37bY9Ic7qM",
+      "thumbnail": "https://i.ytimg.com/vi/t37bY9Ic7qM/mqdefault.jpg",
+      "author": "The School of Life",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "演讲思想",
+      "description": "Maslow's Hierarchy, (or Pyramid), of Needs is one of the central ideas in modern economics and sociology. The work of a once little-known American psychologist, it has grown into an indispensable guide to understanding the modern world. This film explains who Maslow was, what his pyramid is, and why",
+      "published": 1795960823,
+      "published_str": "2026-11-29",
+      "embed_id": "t37bY9Ic7qM",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_G0FJbB-tCSU",
       "youtube_id": "G0FJbB-tCSU",
       "source": "youtube",
@@ -79,7 +104,7 @@
       "id": "youtube_A7SLvR_lQZ4",
       "youtube_id": "A7SLvR_lQZ4",
       "source": "youtube",
-      "title": "Being Betrayed In Love   YT",
+      "title": "Being Betrayed In Love",
       "url": "https://www.youtube.com/watch?v=A7SLvR_lQZ4",
       "thumbnail": "https://i.ytimg.com/vi/A7SLvR_lQZ4/mqdefault.jpg",
       "author": "The School of Life",
@@ -99,32 +124,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_02e84crb5gU",
-      "youtube_id": "02e84crb5gU",
-      "source": "youtube",
-      "title": "You Are Living in the Greatest Museum in the World",
-      "url": "https://www.youtube.com/watch?v=02e84crb5gU",
-      "thumbnail": "https://i.ytimg.com/vi/02e84crb5gU/mqdefault.jpg",
-      "author": "The School of Life",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "演讲思想",
-      "description": "What if the everyday objects filling our homes—our toasters, sneakers, and packaging—are actually the artifacts of a future museum? Andy Warhol famously pointed out that if you lock a department store for a hundred years, it becomes a museum. \nStart your free Membership trial – 2,000+ articles, 1,00",
-      "published": 1795010404,
-      "published_str": "2026-11-18",
-      "embed_id": "02e84crb5gU",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1795842190.1298258
+  "_ts": 1796127879.5839045
 }

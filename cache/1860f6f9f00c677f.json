@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_twNqj0OeLnY",
+      "youtube_id": "twNqj0OeLnY",
+      "source": "youtube",
+      "title": "17 years growing Dr. Seuss solar home. He still sees something new every day",
+      "url": "https://www.youtube.com/watch?v=twNqj0OeLnY",
+      "thumbnail": "https://i.ytimg.com/vi/twNqj0OeLnY/mqdefault.jpg",
+      "author": "Kirsten Dirksen",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "创意设计",
+      "description": "Inspired by the years he spent living in a round teepee, and by the curves of Gaudí's Barcelona, Jeff Beard has spent 17 years letting his house grow into a whimsical, Dr. Seuss-style clamshell of a home in a Rocky Mountain county where almost anything goes.\n\nBut it's not just fantastical art. It's ",
+      "published": 1795995060,
+      "published_str": "2026-11-29",
+      "embed_id": "twNqj0OeLnY",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_PuDNSInJsH0",
       "youtube_id": "PuDNSInJsH0",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_SL-YqpKA-0Y",
-      "youtube_id": "SL-YqpKA-0Y",
-      "source": "youtube",
-      "title": "House was gloomy. Now it's dream modern home that friends crash in",
-      "url": "https://www.youtube.com/watch?v=SL-YqpKA-0Y",
-      "thumbnail": "https://i.ytimg.com/vi/SL-YqpKA-0Y/mqdefault.jpg",
-      "author": "Kirsten Dirksen",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "创意设计",
-      "description": "The home with \"the circus tent roof\" sat on the market for 6 years before Isabella and Diogo visited its dark maze of tiny rooms. Seeing potential in its modernist history, they bought it and began to uncover its more playful past.\n\nArchitects Pablo and Alberto Twose began to study the home's geomet",
-      "published": 1705253333,
-      "published_str": "2024-01-14",
-      "embed_id": "SL-YqpKA-0Y",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1795842183.3249257
+  "_ts": 1796127873.8593373
 }

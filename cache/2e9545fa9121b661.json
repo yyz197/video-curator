@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_twNqj0OeLnY",
+      "youtube_id": "twNqj0OeLnY",
+      "source": "youtube",
+      "title": "17 years growing Dr. Seuss solar home. He still sees something new every day",
+      "url": "https://www.youtube.com/watch?v=twNqj0OeLnY",
+      "thumbnail": "https://i.ytimg.com/vi/twNqj0OeLnY/mqdefault.jpg",
+      "author": "Kirsten Dirksen",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "创意设计",
+      "description": "Inspired by the years he spent living in a round teepee, and by the curves of Gaudí's Barcelona, Jeff Beard has spent 17 years letting his house grow into a whimsical, Dr. Seuss-style clamshell of a home in a Rocky Mountain county where almost anything goes.\n\nBut it's not just fantastical art. It's ",
+      "published": 1795995060,
+      "published_str": "2026-11-29",
+      "embed_id": "twNqj0OeLnY",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_PuDNSInJsH0",
       "youtube_id": "PuDNSInJsH0",
       "source": "youtube",
@@ -99,32 +124,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_R4WxHWQ-i_g",
-      "youtube_id": "R4WxHWQ-i_g",
-      "source": "youtube",
-      "title": "Three-sided greenhouse house masters heat & cold in tranquil Nordic village",
-      "url": "https://www.youtube.com/watch?v=R4WxHWQ-i_g",
-      "thumbnail": "https://i.ytimg.com/vi/R4WxHWQ-i_g/mqdefault.jpg",
-      "author": "Kirsten Dirksen",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "创意设计",
-      "description": "Svend Buchardt is a light lover. Light, he says, makes him breathe, eat, digest, sleep, and live better. \n\nSo he built a three-sided greenhouse house in a tranquil Nordic village, where he lives with his two teenage sons, to get a Mediterranean climate all year round.\n\nHis reasoning is simple. Denma",
-      "published": 1792961225,
-      "published_str": "2026-10-25",
-      "embed_id": "R4WxHWQ-i_g",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1795842192.4845078
+  "_ts": 1796127881.7079043
 }

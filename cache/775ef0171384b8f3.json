@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_0yHz9pnYRmw",
+      "youtube_id": "0yHz9pnYRmw",
+      "source": "youtube",
+      "title": "YOU? CAN? SEE? EVERYTHING?",
+      "url": "https://www.youtube.com/watch?v=0yHz9pnYRmw",
+      "thumbnail": "https://i.ytimg.com/vi/0yHz9pnYRmw/mqdefault.jpg",
+      "author": "Nerdwriter1",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "创意设计",
+      "description": "Check out \"The Book\" here:  https://mdsh.io/nerdwriter\nUse code NERDWRITER for 10% off\n\nSUPPORT THE NERDWRITER ON PATREON: https://www.patreon.com/c/nerdwriter\n\n0:00 YOU CAN\n4:02 Ad\n5:25 SEE EVERYTHING\n\nMUSIC (via Epidemic Sound)\n\nFeeling New - Max Anson\nTracker - Christoffer Moe Ditlevsen\nFeeling N",
+      "published": 1796045428,
+      "published_str": "2026-11-30",
+      "embed_id": "0yHz9pnYRmw",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_a2jlDGZJRBI",
       "youtube_id": "a2jlDGZJRBI",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_cLJAXu5OD-c",
-      "youtube_id": "cLJAXu5OD-c",
-      "source": "youtube",
-      "title": "What The Truman Show Teaches Us About Politics",
-      "url": "https://www.youtube.com/watch?v=cLJAXu5OD-c",
-      "thumbnail": "https://i.ytimg.com/vi/cLJAXu5OD-c/mqdefault.jpg",
-      "author": "Nerdwriter1",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "创意设计",
-      "description": "GET MY BOOK: https://amzn.to/3ymfQPV\n\n\nSupport Nerdwriter videos: https://patreon.com/nerdwriter\nSubscribe: http://bit.ly/SubNerdwriter\n\nFacebook: https://facebook.com/The-Nerdwriter-314141501931192/\nTwitter: https://twitter.com/TheeNerdwriter",
-      "published": 1472652004,
-      "published_str": "2016-08-31",
-      "embed_id": "cLJAXu5OD-c",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1795842182.572131
+  "_ts": 1796127873.18251
 }
