@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_Sg0cEn2-EzQ",
+      "youtube_id": "Sg0cEn2-EzQ",
+      "source": "youtube",
+      "title": "Why Are There Government Shutdowns?: Crash Course US Government #9",
+      "url": "https://www.youtube.com/watch?v=Sg0cEn2-EzQ",
+      "thumbnail": "https://i.ytimg.com/vi/Sg0cEn2-EzQ/mqdefault.jpg",
+      "author": "CrashCourse",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "科学科普",
+      "description": "Why can’t Congress get anything done? In this episode of Big Questions on U.S. Government, we’ll look at why gridlock happens. We’ll consider if the problem comes from how Congress is designed, and how much is magnified by polarization corrupting the system from within.\n\nChapter 1 - Government Shutd",
+      "published": 1796144414,
+      "published_str": "2026-12-01",
+      "embed_id": "Sg0cEn2-EzQ",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_TMTLNFv5MQE",
       "youtube_id": "TMTLNFv5MQE",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_LU7flL6Q0f8",
-      "youtube_id": "LU7flL6Q0f8",
-      "source": "youtube",
-      "title": "Crash Course Political Theory Preview",
-      "url": "https://www.youtube.com/watch?v=LU7flL6Q0f8",
-      "thumbnail": "https://i.ytimg.com/vi/LU7flL6Q0f8/mqdefault.jpg",
-      "author": "CrashCourse",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "科学科普",
-      "description": "Welcome to Crash Course Political Theory! Over the next 13 episodes, Ellie Anderson will introduce you to the perspectives of political thinkers past and present, and explore how political theories apply to the most burning questions of our time. We’ll compare arguments, trace the origins of contemp",
-      "published": 1730390423,
-      "published_str": "2024-10-31",
-      "embed_id": "LU7flL6Q0f8",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1796127867.1410196
+  "_ts": 1796384573.563716
 }

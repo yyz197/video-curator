@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_A2AIKTxvdU4",
+      "youtube_id": "A2AIKTxvdU4",
+      "source": "youtube",
+      "title": "Blind Ranking Numbers (James Maynard) - Numberphile",
+      "url": "https://www.youtube.com/watch?v=A2AIKTxvdU4",
+      "thumbnail": "https://i.ytimg.com/vi/A2AIKTxvdU4/mqdefault.jpg",
+      "author": "Numberphile",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "数学计算机",
+      "description": "Fields Medallist James Maynard takes the toughest test of all (!?) - More links & stuff in full description below ↓↓↓\n\nMore Blink Ranking: https://www.youtube.com/playlist?list=PLamfj2wpJxmo\n\nMore Maynard: https://www.youtube.com/playlist?list=PLt5AfwLFPxWJdwkdjaK1ogByEGiVHdEnM\n\nPatreon: http://www.",
+      "published": 1796233372,
+      "published_str": "2026-12-02",
+      "embed_id": "A2AIKTxvdU4",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_pPIfPh8VCcI",
       "youtube_id": "pPIfPh8VCcI",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_CcZf_7Fb4Us",
-      "youtube_id": "CcZf_7Fb4Us",
-      "source": "youtube",
-      "title": "Error Correcting Curves - Numberphile",
-      "url": "https://www.youtube.com/watch?v=CcZf_7Fb4Us",
-      "thumbnail": "https://i.ytimg.com/vi/CcZf_7Fb4Us/mqdefault.jpg",
-      "author": "Numberphile",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "数学计算机",
-      "description": "Isabel Vogt on error correction, curves, and some big polynomials. Extra footage at: https://youtu.be/eLPfRY4NATw\nMore links & stuff in full description below ↓↓↓\n\nIsabel Vogt at Brown University - https://www.math.brown.edu/ivogt/\n\nNumberphile is supported by the  Simons Laufer Mathematical Science",
-      "published": 1693568181,
-      "published_str": "2023-09-01",
-      "embed_id": "CcZf_7Fb4Us",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1796127869.993978
+  "_ts": 1796384576.9525971
 }

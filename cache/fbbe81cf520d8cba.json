@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_H4-O7__U3FA",
+      "youtube_id": "H4-O7__U3FA",
+      "source": "youtube",
+      "title": "How do stars make light? #scienceexplained #foryou #science #stars",
+      "url": "https://www.youtube.com/watch?v=H4-O7__U3FA",
+      "thumbnail": "https://i.ytimg.com/vi/H4-O7__U3FA/mqdefault.jpg",
+      "author": "The Royal Institution",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "科学科普",
+      "description": "What science topics do you want us to cover next?\n\nMaggie's full talk on the James Webb Space Telescope is available now and linked to this short. Have you watched it yet?\n\nSubscribe for daily science content: http://bit.ly/RiSubscRibe\n\n_________\nThe Ri is on Facebook: http://www.facebook.com/royali",
+      "published": 1796317225,
+      "published_str": "2026-12-03",
+      "embed_id": "H4-O7__U3FA",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_UsUDel-aTjo",
       "youtube_id": "UsUDel-aTjo",
       "source": "youtube",
@@ -1104,7 +1129,7 @@
       "id": "youtube_KiBboUqdD-4",
       "youtube_id": "KiBboUqdD-4",
       "source": "youtube",
-      "title": "Can AI solve the hardest problems in mathematics? | PuzzlingScience with Yang-Hui He",
+      "title": "Can AI solve the hardest problems in mathematics? | Puzzling Science with Yang-Hui He",
       "url": "https://www.youtube.com/watch?v=KiBboUqdD-4",
       "thumbnail": "https://i.ytimg.com/vi/KiBboUqdD-4/mqdefault.jpg",
       "author": "The Royal Institution",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_jo735x7ZiFI",
-      "youtube_id": "jo735x7ZiFI",
-      "source": "youtube",
-      "title": "Why chip pan fires are so dangerous with Ben Ebbrell #science #sortedfood #shorts #foodscience",
-      "url": "https://www.youtube.com/watch?v=jo735x7ZiFI",
-      "thumbnail": "https://i.ytimg.com/vi/jo735x7ZiFI/mqdefault.jpg",
-      "author": "The Royal Institution",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "科学科普",
-      "description": "When you add water to a chip pan fire, it instantly turns to steam under the superheated oil, blasting burning oil droplets into the air 💥⁠\n⁠\nBen Ebbrell and Dan from our Demo team showed exactly why you don't want this to happen, and how to actually put these fires out safely.⁠\n\nWatch the full vide",
-      "published": 1780934428,
-      "published_str": "2026-06-08",
-      "embed_id": "jo735x7ZiFI",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1796127867.6925137
+  "_ts": 1796384574.217699
 }

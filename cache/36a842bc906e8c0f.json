@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_wKAipLtmlsM",
+      "youtube_id": "wKAipLtmlsM",
+      "source": "youtube",
+      "title": "The dazzling bioluminescent critters of the deep sea",
+      "url": "https://www.youtube.com/watch?v=wKAipLtmlsM",
+      "thumbnail": "https://i.ytimg.com/vi/wKAipLtmlsM/mqdefault.jpg",
+      "author": "MinuteEarth",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "科学科普",
+      "description": "We love dazzling, light-up animals so much that we made a holographic sticker set featuring some of our favorites! Check it out at store.dftba.com/ME !",
+      "published": 1796236093,
+      "published_str": "2026-12-02",
+      "embed_id": "wKAipLtmlsM",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_rXba_rlNCjo",
       "youtube_id": "rXba_rlNCjo",
       "source": "youtube",
@@ -717,7 +742,7 @@
       "likes": "",
       "likes_raw": 0,
       "category": "科学科普",
-      "description": "You might not be able to eat this garlic plushie, but you CAN pull apart its cloves to reveal aliin, one of the main chemical ingredients behind allicin's garlic-y deliciousness! https://www.makeship.com/products/garlic-plushie (brought to you by @MinuteFood )\n\nIn the 1850s, German scientists were t",
+      "description": "In the 1850s, German scientists were trying to figure out how to weigh a forest – but they weren’t particularly interested in the trees. Because as it turns out, forests are much more than trees, and trees aren't the heaviest – or even the second heaviest – part of a forest.\n\nLEARN MORE\n************",
       "published": 1786132340,
       "published_str": "2026-08-07",
       "embed_id": "Iuj-Ha3u074",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_FiCjb4ripBM",
-      "youtube_id": "FiCjb4ripBM",
-      "source": "youtube",
-      "title": "Are Scientists Going Extinct?",
-      "url": "https://www.youtube.com/watch?v=FiCjb4ripBM",
-      "thumbnail": "https://i.ytimg.com/vi/FiCjb4ripBM/mqdefault.jpg",
-      "author": "MinuteEarth",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "科学科普",
-      "description": "Remove your personal information from the web at https://joindeleteme.com/EARTH and use code EARTH for 20% off\n\nAI is evolving so fast that soon it might be able to take over scientific research...but what would that look like?\n\nLEARN MORE\n**************\nTo learn more about this topic, start your go",
-      "published": 1732731690,
-      "published_str": "2024-11-27",
-      "embed_id": "FiCjb4ripBM",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1796127868.281976
+  "_ts": 1796384575.1615646
 }
