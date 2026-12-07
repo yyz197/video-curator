@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_f9AWAA6Lme8",
+      "youtube_id": "f9AWAA6Lme8",
+      "source": "youtube",
+      "title": "What Happens When You Add Coca-Cola to Scrambled Eggs?",
+      "url": "https://www.youtube.com/watch?v=f9AWAA6Lme8",
+      "thumbnail": "https://i.ytimg.com/vi/f9AWAA6Lme8/mqdefault.jpg",
+      "author": "Bon Appétit",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "美食旅游",
+      "description": "What happens when you add Coca-Cola to scrambled eggs? We put this unusual viral egg recipe to the test.\n\nWant Bon Appétit shirts, hats and more? https://shop.bonappetit.com/?utm_source=youtube&utm_brand=ba&utm_campaign=aud-dev&utm_medium=video&utm_content=merch-shop-promo\r\n\r\nStill haven’t subscribe",
+      "published": 1796403613,
+      "published_str": "2026-12-04",
+      "embed_id": "f9AWAA6Lme8",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_dxgIiH2O-tk",
       "youtube_id": "dxgIiH2O-tk",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_HjsqE5SdAng",
-      "youtube_id": "HjsqE5SdAng",
-      "source": "youtube",
-      "title": "How NYC’s Best Korean Fried Chicken is Made | Made to Order | Bon Appétit",
-      "url": "https://www.youtube.com/watch?v=HjsqE5SdAng",
-      "thumbnail": "https://i.ytimg.com/vi/HjsqE5SdAng/mqdefault.jpg",
-      "author": "Bon Appétit",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "美食旅游",
-      "description": "Chef Junghyun Park of Atoboy’s in NYC joins Bon Appétit to show how he makes perfect Korean fried chicken. Crispy on the outside and juicy on the inside, Park uses a double-fry technique and a fermented jalapeño marinade. From achieving a crunchy texture with rice flour batter to achieving bold flav",
-      "published": 1777996803,
-      "published_str": "2026-05-05",
-      "embed_id": "HjsqE5SdAng",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1796384582.6636693
+  "_ts": 1796618639.4805787
 }

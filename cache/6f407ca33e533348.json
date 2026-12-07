@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_Cg6ROOBmBOk",
+      "youtube_id": "Cg6ROOBmBOk",
+      "source": "youtube",
+      "title": "This Rock is Made of Asbestos…",
+      "url": "https://www.youtube.com/watch?v=Cg6ROOBmBOk",
+      "thumbnail": "https://i.ytimg.com/vi/Cg6ROOBmBOk/mqdefault.jpg",
+      "author": "Veritasium",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "科学科普",
+      "description": "This gemstone looks safe…but it hides one of the most dangerous minerals on Earth.\n\nTiger's eye gemstones are famous for their shimmer, but that is actually caused by asbestos fibers trapped in quartz.",
+      "published": 1796400735,
+      "published_str": "2026-12-04",
+      "embed_id": "Cg6ROOBmBOk",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_EAuscabJPAk",
       "youtube_id": "EAuscabJPAk",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_vjDYfvPW4mA",
-      "youtube_id": "vjDYfvPW4mA",
-      "source": "youtube",
-      "title": "What Everyone Gets Wrong About Planes",
-      "url": "https://www.youtube.com/watch?v=vjDYfvPW4mA",
-      "thumbnail": "https://i.ytimg.com/vi/vjDYfvPW4mA/mqdefault.jpg",
-      "author": "Veritasium",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "科学科普",
-      "description": "Myths and misconceptions about planes. Go to https://groundnews.com/Ver to see through media misconceptions and get all sides of every story. Subscribe to save 40% off unlimited access through our link.\n\nIf you enjoyed this video and want to go deeper, you'll find extended interviews, deleted scenes",
-      "published": 1725148238,
-      "published_str": "2024-08-31",
-      "embed_id": "vjDYfvPW4mA",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1796384572.9557369
+  "_ts": 1796618627.8356771
 }

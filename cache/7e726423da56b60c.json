@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_DGDjlGCrHB0",
+      "youtube_id": "DGDjlGCrHB0",
+      "source": "youtube",
+      "title": "Build iOS & Android Apps Using Parallel AI Agents",
+      "url": "https://www.youtube.com/watch?v=DGDjlGCrHB0",
+      "thumbnail": "https://i.ytimg.com/vi/DGDjlGCrHB0/mqdefault.jpg",
+      "author": "freeCodeCamp.org",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "数学计算机",
+      "description": "Learn how to build, test, and package a complete cross-platform travel planner app for iOS and Android from scratch using Claude Code, React Native, and Expo. You'll discover how to run cloud-based iOS and Android simulators directly in your browser and set up Expo's QA Swarm so parallel AI agents c",
+      "published": 1796397901,
+      "published_str": "2026-12-04",
+      "embed_id": "DGDjlGCrHB0",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_5tigibIvyFo",
       "youtube_id": "5tigibIvyFo",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_u-Jl7bzab8A",
-      "youtube_id": "u-Jl7bzab8A",
-      "source": "youtube",
-      "title": "Codex Essentials – AI Assisted Agentic Development Course",
-      "url": "https://www.youtube.com/watch?v=u-Jl7bzab8A",
-      "thumbnail": "https://i.ytimg.com/vi/u-Jl7bzab8A/mqdefault.jpg",
-      "author": "freeCodeCamp.org",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "数学计算机",
-      "description": "Learn how to use Codex to accelerate real-world coding workflows and developer productivity.\n\nCreated by @ExamProChannel \n\nCourse info: https://www.exampro.co/exp-codex-01\n\n❤️ Support for this channel comes from our friends at Scrimba – the coding platform that's reinvented interactive learning: htt",
-      "published": 1776160894,
-      "published_str": "2026-04-14",
-      "embed_id": "u-Jl7bzab8A",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1796384577.7078314
+  "_ts": 1796618634.6517317
 }

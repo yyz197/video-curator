@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_kaR8-BNA45k",
+      "youtube_id": "kaR8-BNA45k",
+      "source": "youtube",
+      "title": "Other lives were expensive. Now she builds full-circle homestead solo",
+      "url": "https://www.youtube.com/watch?v=kaR8-BNA45k",
+      "thumbnail": "https://i.ytimg.com/vi/kaR8-BNA45k/mqdefault.jpg",
+      "author": "Kirsten Dirksen",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "创意设计",
+      "description": "Ten years ago, Wren moved onto raw land in the Ozarks with no power, no water and no building experience. \n\nToday, her 18 acres hold a food forest, several hand-built shelters, solar power, a gravity-fed water system, and a huge, still-unfinished two-story straw bale house that she is building to ho",
+      "published": 1796599326,
+      "published_str": "2026-12-06",
+      "embed_id": "kaR8-BNA45k",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_twNqj0OeLnY",
       "youtube_id": "twNqj0OeLnY",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_hDMv6wPYlr0",
-      "youtube_id": "hDMv6wPYlr0",
-      "source": "youtube",
-      "title": "Solo girl terraforms lava field with off-grid oasis & rugged tiny home 🏝️",
-      "url": "https://www.youtube.com/watch?v=hDMv6wPYlr0",
-      "thumbnail": "https://i.ytimg.com/vi/hDMv6wPYlr0/mqdefault.jpg",
-      "author": "Kirsten Dirksen",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "创意设计",
-      "description": "15 years ago, Jade Chen left New York City to settle on a remote lava field far from any store or utility. She bought 1/6 of an acre on top of a neighborhood that had been buried in the 1990 eruption. \n\nJade was one of the first to return to the area but slowly others joined, and now despite being f",
-      "published": 1705860588,
-      "published_str": "2024-01-21",
-      "embed_id": "hDMv6wPYlr0",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1796384581.4965773
+  "_ts": 1796618638.3859313
 }

@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_Cg6ROOBmBOk",
+      "youtube_id": "Cg6ROOBmBOk",
+      "source": "youtube",
+      "title": "This Rock is Made of Asbestos…",
+      "url": "https://www.youtube.com/watch?v=Cg6ROOBmBOk",
+      "thumbnail": "https://i.ytimg.com/vi/Cg6ROOBmBOk/mqdefault.jpg",
+      "author": "Veritasium",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "科学科普",
+      "description": "This gemstone looks safe…but it hides one of the most dangerous minerals on Earth.\n\nTiger's eye gemstones are famous for their shimmer, but that is actually caused by asbestos fibers trapped in quartz.",
+      "published": 1796400735,
+      "published_str": "2026-12-04",
+      "embed_id": "Cg6ROOBmBOk",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_EAuscabJPAk",
       "youtube_id": "EAuscabJPAk",
       "source": "youtube",
@@ -99,32 +124,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_uXuQF_PPg5U",
-      "youtube_id": "uXuQF_PPg5U",
-      "source": "youtube",
-      "title": "Randomness is a lie. Let me explain",
-      "url": "https://www.youtube.com/watch?v=uXuQF_PPg5U",
-      "thumbnail": "https://i.ytimg.com/vi/uXuQF_PPg5U/mqdefault.jpg",
-      "author": "Veritasium",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "科学科普",
-      "description": "Is anything random? Sponsored by Hostinger. Go to https://hostinger.com/veritasium and use code VERITASIUM for an additional 10% off.\n\nFor more on Bell tests, watch our video - https://www.youtube.com/watch?v=NIk_0AW5hFU\n\nYou can also check out Matthew Bolan’s video on the maths behind his Minecraft",
-      "published": 1795033784,
-      "published_str": "2026-11-18",
-      "embed_id": "uXuQF_PPg5U",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1796384588.3359802
+  "_ts": 1796618643.5060635
 }

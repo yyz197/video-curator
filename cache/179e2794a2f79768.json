@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_DGDjlGCrHB0",
+      "youtube_id": "DGDjlGCrHB0",
+      "source": "youtube",
+      "title": "Build iOS & Android Apps Using Parallel AI Agents",
+      "url": "https://www.youtube.com/watch?v=DGDjlGCrHB0",
+      "thumbnail": "https://i.ytimg.com/vi/DGDjlGCrHB0/mqdefault.jpg",
+      "author": "freeCodeCamp.org",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "数学计算机",
+      "description": "Learn how to build, test, and package a complete cross-platform travel planner app for iOS and Android from scratch using Claude Code, React Native, and Expo. You'll discover how to run cloud-based iOS and Android simulators directly in your browser and set up Expo's QA Swarm so parallel AI agents c",
+      "published": 1796397901,
+      "published_str": "2026-12-04",
+      "embed_id": "DGDjlGCrHB0",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_5tigibIvyFo",
       "youtube_id": "5tigibIvyFo",
       "source": "youtube",
@@ -99,32 +124,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_ajfQWhGQGLE",
-      "youtube_id": "ajfQWhGQGLE",
-      "source": "youtube",
-      "title": "Codex & AI Coding Agents - Learn Agentic Coding",
-      "url": "https://www.youtube.com/watch?v=ajfQWhGQGLE",
-      "thumbnail": "https://i.ytimg.com/vi/ajfQWhGQGLE/mqdefault.jpg",
-      "author": "freeCodeCamp.org",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "数学计算机",
-      "description": "Learn agentic coding with AI coding agents such as Codex: prompting, plan mode, skills, testing, Git, secrets, permissions and MCP in one hands-on course.\n\n✏️ Study this course interactively on Scrimba: \nhttps://scrimba.com/learn-agentic-coding-c0g68l84pg?via=scrimbafcc\n\nCode is available on the Scr",
-      "published": 1794312039,
-      "published_str": "2026-11-10",
-      "embed_id": "ajfQWhGQGLE",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1796384589.5418847
+  "_ts": 1796618644.8858678
 }
