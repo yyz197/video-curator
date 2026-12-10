@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_JyVvDgiowtg",
+      "youtube_id": "JyVvDgiowtg",
+      "source": "youtube",
+      "title": "Are There Infinite Versions of You?",
+      "url": "https://www.youtube.com/watch?v=JyVvDgiowtg",
+      "thumbnail": "https://i.ytimg.com/vi/JyVvDgiowtg/mqdefault.jpg",
+      "author": "PBS Space Time",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "科学科普",
+      "description": "Are there infinite versions of you living in the quantum multiverse? Well if Hugh Everett’s Many Worlds Theory of quantum mechanics is is correct, there very well might be. \n\nCheck out the Space Time Merch Store\nhttps://www.pbsspacetime.com/shop\n\nCheck out the New Space Time Home Page\nhttps://www.pb",
+      "published": 1796762710,
+      "published_str": "2026-12-08",
+      "embed_id": "JyVvDgiowtg",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_ZKFKSbmJk_I",
       "youtube_id": "ZKFKSbmJk_I",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_rQnNghhPw6o",
-      "youtube_id": "rQnNghhPw6o",
-      "source": "youtube",
-      "title": "Could We Decode Alien Physics?",
-      "url": "https://www.youtube.com/watch?v=rQnNghhPw6o",
-      "thumbnail": "https://i.ytimg.com/vi/rQnNghhPw6o/mqdefault.jpg",
-      "author": "PBS Space Time",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "科学科普",
-      "description": "PBS Member Stations rely on viewers like you. To support your local station, go to:http://to.pbs.org/DonateSPACE\n\nSign Up on Patreon to get access to the Space Time Discord!\nhttps://www.patreon.com/pbsspacetime\n\nHow hard can it really be to decode alien physics and engineering? It’s gotta map to our",
-      "published": 1656620101,
-      "published_str": "2022-06-30",
-      "embed_id": "rQnNghhPw6o",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1796618628.4446194
+  "_ts": 1796902674.3469212
 }

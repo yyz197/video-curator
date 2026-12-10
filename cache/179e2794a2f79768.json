@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_mIIqpQvEkH8",
+      "youtube_id": "mIIqpQvEkH8",
+      "source": "youtube",
+      "title": "Build AI Agents From Scratch with JavaScript – Full Course",
+      "url": "https://www.youtube.com/watch?v=mIIqpQvEkH8",
+      "thumbnail": "https://i.ytimg.com/vi/mIIqpQvEkH8/mqdefault.jpg",
+      "author": "freeCodeCamp.org",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "数学计算机",
+      "description": "✏️ Study this course interactively on Scrimba: https://scrimba.com/fcc-ai-agents\n\nLearn how AI agents work by building one from scratch with the OpenAI API, from tool calling and the agent loop to a real, grounded product.\n\nCode is available on the Scrimba course page for each lesson.\n\nAn AI agent i",
+      "published": 1796837360,
+      "published_str": "2026-12-09",
+      "embed_id": "mIIqpQvEkH8",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_DGDjlGCrHB0",
       "youtube_id": "DGDjlGCrHB0",
       "source": "youtube",
@@ -99,32 +124,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_ybe6EGe_wjo",
-      "youtube_id": "ybe6EGe_wjo",
-      "source": "youtube",
-      "title": "Learn Data Structures and Algorithms in Python with Visualizations",
-      "url": "https://www.youtube.com/watch?v=ybe6EGe_wjo",
-      "thumbnail": "https://i.ytimg.com/vi/ybe6EGe_wjo/mqdefault.jpg",
-      "author": "freeCodeCamp.org",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "数学计算机",
-      "description": "Learn data structures and algorithms in Python in this beginner's course. This course covers arrays, linked lists, stacks, queues, hash tables, trees, heaps, and graphs, plus recursion, searching, sorting, and interview prep. Each topic is explained with custom animations and visualizations alongsid",
-      "published": 1795005466,
-      "published_str": "2026-11-18",
-      "embed_id": "ybe6EGe_wjo",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1796618644.8858678
+  "_ts": 1796902689.768032
 }

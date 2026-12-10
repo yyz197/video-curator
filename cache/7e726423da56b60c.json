@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_mIIqpQvEkH8",
+      "youtube_id": "mIIqpQvEkH8",
+      "source": "youtube",
+      "title": "Build AI Agents From Scratch with JavaScript – Full Course",
+      "url": "https://www.youtube.com/watch?v=mIIqpQvEkH8",
+      "thumbnail": "https://i.ytimg.com/vi/mIIqpQvEkH8/mqdefault.jpg",
+      "author": "freeCodeCamp.org",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "数学计算机",
+      "description": "✏️ Study this course interactively on Scrimba: https://scrimba.com/fcc-ai-agents\n\nLearn how AI agents work by building one from scratch with the OpenAI API, from tool calling and the agent loop to a real, grounded product.\n\nCode is available on the Scrimba course page for each lesson.\n\nAn AI agent i",
+      "published": 1796837360,
+      "published_str": "2026-12-09",
+      "embed_id": "mIIqpQvEkH8",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_DGDjlGCrHB0",
       "youtube_id": "DGDjlGCrHB0",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_6gKAC9cWNZQ",
-      "youtube_id": "6gKAC9cWNZQ",
-      "source": "youtube",
-      "title": "When it comes to vibe coding, Chris asks: is it for a program or a product?",
-      "url": "https://www.youtube.com/watch?v=6gKAC9cWNZQ",
-      "thumbnail": "https://i.ytimg.com/vi/6gKAC9cWNZQ/mqdefault.jpg",
-      "author": "freeCodeCamp.org",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "数学计算机",
-      "description": "When it comes to vibe coding, Chris asks: is it for a program or a product? He thinks this is an important distinction, and talks about it with Quincy on the freeCodeCamp podcast.",
-      "published": 1776168339,
-      "published_str": "2026-04-14",
-      "embed_id": "6gKAC9cWNZQ",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1796618634.6517317
+  "_ts": 1796902679.4474156
 }

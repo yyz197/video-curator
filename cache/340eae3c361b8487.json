@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_JyVvDgiowtg",
+      "youtube_id": "JyVvDgiowtg",
+      "source": "youtube",
+      "title": "Are There Infinite Versions of You?",
+      "url": "https://www.youtube.com/watch?v=JyVvDgiowtg",
+      "thumbnail": "https://i.ytimg.com/vi/JyVvDgiowtg/mqdefault.jpg",
+      "author": "PBS Space Time",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "科学科普",
+      "description": "Are there infinite versions of you living in the quantum multiverse? Well if Hugh Everett’s Many Worlds Theory of quantum mechanics is is correct, there very well might be. \n\nCheck out the Space Time Merch Store\nhttps://www.pbsspacetime.com/shop\n\nCheck out the New Space Time Home Page\nhttps://www.pb",
+      "published": 1796762710,
+      "published_str": "2026-12-08",
+      "embed_id": "JyVvDgiowtg",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_ZKFKSbmJk_I",
       "youtube_id": "ZKFKSbmJk_I",
       "source": "youtube",
@@ -99,32 +124,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_wCRzZ0ccP_0",
-      "youtube_id": "wCRzZ0ccP_0",
-      "source": "youtube",
-      "title": "AI Is Breaking Math. Will It Solve Physics Next?",
-      "url": "https://www.youtube.com/watch?v=wCRzZ0ccP_0",
-      "thumbnail": "https://i.ytimg.com/vi/wCRzZ0ccP_0/mqdefault.jpg",
-      "author": "PBS Space Time",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "科学科普",
-      "description": "Displate’s Black Friday sale is give you up to up to for 42% off at: https://displate.com/l/spacetime when you use the code: SPACETIME \n(Promotions do not apply to Limited Editions and Shards)\n\nAI is solving mathematical problems that have stumped humanity for decades. But can it do more than solve ",
-      "published": 1794946518,
-      "published_str": "2026-11-17",
-      "embed_id": "wCRzZ0ccP_0",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1796618643.6243358
+  "_ts": 1796902688.7120843
 }
