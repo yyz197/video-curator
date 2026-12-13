@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_C7NEj5te4L4",
+      "youtube_id": "C7NEj5te4L4",
+      "source": "youtube",
+      "title": "Molting Is Horrifying",
+      "url": "https://www.youtube.com/watch?v=C7NEj5te4L4",
+      "thumbnail": "https://i.ytimg.com/vi/C7NEj5te4L4/mqdefault.jpg",
+      "author": "MinuteEarth",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "科学科普",
+      "description": "Having an exoskeleton can be awesome; it can protect animals from predators, make them super-strong relative to their size, and buffer them from the elements. But there’s one horrifying drawback to having an exoskeleton: they have to be slowly peeled off.\n\nLEARN MORE\n**************\nTo learn more abo",
+      "published": 1797012065,
+      "published_str": "2026-12-11",
+      "embed_id": "C7NEj5te4L4",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_wKAipLtmlsM",
       "youtube_id": "wKAipLtmlsM",
       "source": "youtube",
@@ -99,32 +124,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_JnGar-MSZwU",
-      "youtube_id": "JnGar-MSZwU",
-      "source": "youtube",
-      "title": "The Time an Airplane Hit a Bird at Cruising Altitude (11,000 METERS)",
-      "url": "https://www.youtube.com/watch?v=JnGar-MSZwU",
-      "thumbnail": "https://i.ytimg.com/vi/JnGar-MSZwU/mqdefault.jpg",
-      "author": "MinuteEarth",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "科学科普",
-      "description": "In 1973, an airliner struck a bird called a Rüppell's griffon vulture at a cruising height of over 11,000 meters(!!!). That’s WAY above the height at which most birds fly.  🦅\n\nSorry if this increases any flying anxiety y'all might have 🥲",
-      "published": 1795129367,
-      "published_str": "2026-11-19",
-      "embed_id": "JnGar-MSZwU",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1796902689.0190818
+  "_ts": 1797157277.4136052
 }
