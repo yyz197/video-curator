@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_QazQbr7aFWo",
+      "youtube_id": "QazQbr7aFWo",
+      "source": "youtube",
+      "title": "Why does everything important run on Linux?",
+      "url": "https://www.youtube.com/watch?v=QazQbr7aFWo",
+      "thumbnail": "https://i.ytimg.com/vi/QazQbr7aFWo/mqdefault.jpg",
+      "author": "Veritasium",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "科学科普",
+      "description": "Why is a publically available operating system controlling some of the most important machines on the planet?",
+      "published": 1797343207,
+      "published_str": "2026-12-15",
+      "embed_id": "QazQbr7aFWo",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_2i-S2N7cENw",
       "youtube_id": "2i-S2N7cENw",
       "source": "youtube",
@@ -804,7 +829,7 @@
       "id": "youtube_J1WoNuemKOg",
       "youtube_id": "J1WoNuemKOg",
       "source": "youtube",
-      "title": "We sent a camera to space to film the solar eclipse",
+      "title": "This is what a total solar eclipse looks like from space",
       "url": "https://www.youtube.com/watch?v=J1WoNuemKOg",
       "thumbnail": "https://i.ytimg.com/vi/J1WoNuemKOg/mqdefault.jpg",
       "author": "Veritasium",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_cUBz04LlLVk",
-      "youtube_id": "cUBz04LlLVk",
-      "source": "youtube",
-      "title": "People said this experiment was impossible, so we tested it",
-      "url": "https://www.youtube.com/watch?v=cUBz04LlLVk",
-      "thumbnail": "https://i.ytimg.com/vi/cUBz04LlLVk/mqdefault.jpg",
-      "author": "Veritasium",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "科学科普",
-      "description": "The world’s first look inside a thermite reaction. Use code veritasium at https://incogni.com/veritasium to get an exclusive 60% off an annual Incogni plan.\n\nA massive thank you to everyone at Goldschmidt for making this possible. With special thanks to Dr. Axel Hoeschen, Christof Gassmann and Claud",
-      "published": 1728149258,
-      "published_str": "2024-10-05",
-      "embed_id": "cUBz04LlLVk",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1797157262.9291658
+  "_ts": 1797416459.41994
 }

@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_75odjxjEXYs",
+      "youtube_id": "75odjxjEXYs",
+      "source": "youtube",
+      "title": "Living 180-ft underground in Cold War silo as 3rd generation missileer veteran",
+      "url": "https://www.youtube.com/watch?v=75odjxjEXYs",
+      "thumbnail": "https://i.ytimg.com/vi/75odjxjEXYs/mqdefault.jpg",
+      "author": "Kirsten Dirksen",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "创意设计",
+      "description": "As a teenager at the New Mexico Military Institute in Roswell, Gary Baker used to explore abandoned Cold War missile silos in the desert nearby. Today he lives in one.\n\nGary's father and grandfather helped build several silos in Alaska and the northwest U.S., so he knew the history well. Decades lat",
+      "published": 1797209526,
+      "published_str": "2026-12-14",
+      "embed_id": "75odjxjEXYs",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_kaR8-BNA45k",
       "youtube_id": "kaR8-BNA45k",
       "source": "youtube",
@@ -99,32 +124,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_Re-60bdrzow",
-      "youtube_id": "Re-60bdrzow",
-      "source": "youtube",
-      "title": "Nobody wanted underground fixer-upper. He turned it into 4-story family fort",
-      "url": "https://www.youtube.com/watch?v=Re-60bdrzow",
-      "thumbnail": "https://i.ytimg.com/vi/Re-60bdrzow/mqdefault.jpg",
-      "author": "Kirsten Dirksen",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "创意设计",
-      "description": "Jeff Young and his wife Adrian had been carrying around a photo of a dream house for years: an arched, glass-sided mountain haven that would let their family feel immersed in the outdoors. Then they walked into a house in Pagosa Springs, Colorado, that nobody seemed to want, and it looked like a nea",
-      "published": 1794181739,
-      "published_str": "2026-11-08",
-      "embed_id": "Re-60bdrzow",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1797157279.7282271
+  "_ts": 1797416474.9824538
 }

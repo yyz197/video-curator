@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_uGMueYoXpvg",
+      "youtube_id": "uGMueYoXpvg",
+      "source": "youtube",
+      "title": "How Grant Thompson Became a Great Pilot",
+      "url": "https://www.youtube.com/watch?v=uGMueYoXpvg",
+      "thumbnail": "https://i.ytimg.com/vi/uGMueYoXpvg/mqdefault.jpg",
+      "author": "TKOR",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "科学科普",
+      "description": "These were the things Grant Thompson did in order to be a great pilot. \n\nFollow us on Social Media: https://linktr.ee/tkor1\n\nWARNING:\n\nThis video is only for entertainment purposes. If you rely on the information portrayed in this video, you assume the responsibility for the results. Have fun, but a",
+      "published": 1797267604,
+      "published_str": "2026-12-14",
+      "embed_id": "uGMueYoXpvg",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_qZ-JTkOZ1fg",
       "youtube_id": "qZ-JTkOZ1fg",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_rZWUkl6qYPg",
-      "youtube_id": "rZWUkl6qYPg",
-      "source": "youtube",
-      "title": "MAGNETIC SLIME SWALLOWS GIANT MAGNETS",
-      "url": "https://www.youtube.com/watch?v=rZWUkl6qYPg",
-      "thumbnail": "https://i.ytimg.com/vi/rZWUkl6qYPg/mqdefault.jpg",
-      "author": "TKOR",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "科学科普",
-      "description": "We made some slime that was magnetic and wanted to see if it could swallow giant magnets. \n\nCheck out the list of materials we used, linked below! ⬇️🔗\n\nJoin our NEW DISCORD: https://discord.gg/CPUzJgaHaG\n\nFollow us on Social Media: https://linktr.ee/tkor1\n\nRoyalty Free Music from Epidemic Sound.\n\nWA",
-      "published": 1741730442,
-      "published_str": "2025-03-11",
-      "embed_id": "rZWUkl6qYPg",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1797157264.0240748
+  "_ts": 1797416460.5102055
 }

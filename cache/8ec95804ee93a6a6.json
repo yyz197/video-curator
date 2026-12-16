@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_ebYWkiAg7IU",
+      "youtube_id": "ebYWkiAg7IU",
+      "source": "youtube",
+      "title": "How to Panic a Little Less",
+      "url": "https://www.youtube.com/watch?v=ebYWkiAg7IU",
+      "thumbnail": "https://i.ytimg.com/vi/ebYWkiAg7IU/mqdefault.jpg",
+      "author": "The School of Life",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "演讲思想",
+      "description": "The philosopher Spinoza shows us that our minds possess an under-appreciated ability to adopt a broader perspective, from which our anxieties appear vanishingly small - and eminently manageable.\n\nEnjoying our Youtube videos? Get full access to all our audio content, videos, and thousands of thought-",
+      "published": 1797170410,
+      "published_str": "2026-12-13",
+      "embed_id": "ebYWkiAg7IU",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_Kj5Y2JDVn5c",
       "youtube_id": "Kj5Y2JDVn5c",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_WpZcq-8g67o",
-      "youtube_id": "WpZcq-8g67o",
-      "source": "youtube",
-      "title": "How Not to Feel Too Bad About Being Single",
-      "url": "https://www.youtube.com/watch?v=WpZcq-8g67o",
-      "thumbnail": "https://i.ytimg.com/vi/WpZcq-8g67o/mqdefault.jpg",
-      "author": "The School of Life",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "演讲思想",
-      "description": "Emotional Intelligence, Daily. Start now: https://www.theschooloflife.com/subscription/ \nAre you cheerfully single or catastrophically single? This film explores why some people find peace in solitude while others experience an existential crisis without a partner. Discover how your childhood relati",
-      "published": 1765980062,
-      "published_str": "2025-12-17",
-      "embed_id": "WpZcq-8g67o",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1797157266.2342055
+  "_ts": 1797416462.5109913
 }

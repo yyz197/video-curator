@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_75odjxjEXYs",
+      "youtube_id": "75odjxjEXYs",
+      "source": "youtube",
+      "title": "Living 180-ft underground in Cold War silo as 3rd generation missileer veteran",
+      "url": "https://www.youtube.com/watch?v=75odjxjEXYs",
+      "thumbnail": "https://i.ytimg.com/vi/75odjxjEXYs/mqdefault.jpg",
+      "author": "Kirsten Dirksen",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "创意设计",
+      "description": "As a teenager at the New Mexico Military Institute in Roswell, Gary Baker used to explore abandoned Cold War missile silos in the desert nearby. Today he lives in one.\n\nGary's father and grandfather helped build several silos in Alaska and the northwest U.S., so he knew the history well. Decades lat",
+      "published": 1797209526,
+      "published_str": "2026-12-14",
+      "embed_id": "75odjxjEXYs",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_kaR8-BNA45k",
       "youtube_id": "kaR8-BNA45k",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_BKdiXGLd1Mg",
-      "youtube_id": "BKdiXGLd1Mg",
-      "source": "youtube",
-      "title": "Uber driver saves money to build hand-cranked Expandable Home",
-      "url": "https://www.youtube.com/watch?v=BKdiXGLd1Mg",
-      "thumbnail": "https://i.ytimg.com/vi/BKdiXGLd1Mg/mqdefault.jpg",
-      "author": "Kirsten Dirksen",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "创意设计",
-      "description": "Ten years ago, Kamal Kadhar began dreaming about a home that could be easily transported around the world and could unfold upon delivery in just an hour with fridge, beds, sinks included, ready for overnights. \n\nUsing 8 years worth of earnings as an Uber driver, Kamal built a container-sized home (7",
-      "published": 1706466627,
-      "published_str": "2024-01-28",
-      "embed_id": "BKdiXGLd1Mg",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1797157270.439598
+  "_ts": 1797416466.544393
 }
