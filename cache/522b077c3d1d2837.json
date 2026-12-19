@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_j2OwxOGwadU",
+      "youtube_id": "j2OwxOGwadU",
+      "source": "youtube",
+      "title": "This solution defies* expectations",
+      "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
+      "thumbnail": "https://i.ytimg.com/vi/j2OwxOGwadU/mqdefault.jpg",
+      "author": "3Blue1Brown",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "数学计算机",
+      "description": "Did I say defies? I meant \"makes clever use of\".\nVirtual career fair: https://3b1b.com/talent\nPatreon post with solutions to others: https://members.3blue1brown.com/posts/linearity-of-178478888\nAn equally valuable form of support is to simply share the videos.\nHome page: https://www.3blue1brown.com\n",
+      "published": 1797461515,
+      "published_str": "2026-12-16",
+      "embed_id": "j2OwxOGwadU",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_FRxrnyYaNuc",
       "youtube_id": "FRxrnyYaNuc",
       "source": "youtube",
@@ -99,32 +124,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_zqzk43bSdDI",
-      "youtube_id": "zqzk43bSdDI",
-      "source": "youtube",
-      "title": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
-      "url": "https://www.youtube.com/watch?v=zqzk43bSdDI",
-      "thumbnail": "https://i.ytimg.com/vi/zqzk43bSdDI/mqdefault.jpg",
-      "author": "3Blue1Brown",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "数学计算机",
-      "description": "Hypothetical no more\nAnnouncement by Levent Alpöge: https://alpo.ge/remark.pdf\n\nComments from Alessandro Maria Masullo on his work on GRH: https://sites.google.com/view/tmotp/home\n\n0:00 - Kevin Buzzard\n0:45 - Ken Ono\n1:14 - Elliot Glazer\n1:28 - Jordan Ellenberg\n2:18 - Leo de Moura\n3:14 - Terence Tao",
-      "published": 1795312932,
-      "published_str": "2026-11-22",
-      "embed_id": "zqzk43bSdDI",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1797416472.9118965
+  "_ts": 1797648382.5289462
 }

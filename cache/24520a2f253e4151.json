@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_j2OwxOGwadU",
+      "youtube_id": "j2OwxOGwadU",
+      "source": "youtube",
+      "title": "This solution defies* expectations",
+      "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
+      "thumbnail": "https://i.ytimg.com/vi/j2OwxOGwadU/mqdefault.jpg",
+      "author": "3Blue1Brown",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "数学计算机",
+      "description": "Did I say defies? I meant \"makes clever use of\".\nVirtual career fair: https://3b1b.com/talent\nPatreon post with solutions to others: https://members.3blue1brown.com/posts/linearity-of-178478888\nAn equally valuable form of support is to simply share the videos.\nHome page: https://www.3blue1brown.com\n",
+      "published": 1797461515,
+      "published_str": "2026-12-16",
+      "embed_id": "j2OwxOGwadU",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_FRxrnyYaNuc",
       "youtube_id": "FRxrnyYaNuc",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_wTJI_WuZSwE",
-      "youtube_id": "wTJI_WuZSwE",
-      "source": "youtube",
-      "title": "The impossible chessboard puzzle",
-      "url": "https://www.youtube.com/watch?v=wTJI_WuZSwE",
-      "thumbnail": "https://i.ytimg.com/vi/wTJI_WuZSwE/mqdefault.jpg",
-      "author": "3Blue1Brown",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "数学计算机",
-      "description": "An information puzzle with an interesting twist\nSolution on Stand-up Maths: https://youtu.be/as7Gkm7Y7h4\nHelp fund future projects: https://www.patreon.com/3blue1brown\nAn equally valuable form of support is to simply share some of the videos.\nSpecial thanks to these supporters: https://3b1b.co/chess",
-      "published": 1593975036,
-      "published_str": "2020-07-05",
-      "embed_id": "wTJI_WuZSwE",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1797416463.1644406
+  "_ts": 1797648372.0820847
 }

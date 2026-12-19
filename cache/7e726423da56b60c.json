@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_paUPGVfRgb4",
+      "youtube_id": "paUPGVfRgb4",
+      "source": "youtube",
+      "title": "What if we actually crack RSA-2048 encryption? How screwed would we really be?",
+      "url": "https://www.youtube.com/watch?v=paUPGVfRgb4",
+      "thumbnail": "https://i.ytimg.com/vi/paUPGVfRgb4/mqdefault.jpg",
+      "author": "freeCodeCamp.org",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "数学计算机",
+      "description": "What if AI actually cracked RSA-2048 encryption? This video examines the real-world fallout of migrating to post-quantum cryptography. You'll learn how integer factorization and TLS handshakes protect everyday internet traffic, why larger post-quantum keys like ML-KEM and ML-DSA break legacy firewal",
+      "published": 1797436479,
+      "published_str": "2026-12-16",
+      "embed_id": "paUPGVfRgb4",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_mIIqpQvEkH8",
       "youtube_id": "mIIqpQvEkH8",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_A84bznMx89A",
-      "youtube_id": "A84bznMx89A",
-      "source": "youtube",
-      "title": "Why repeat business is so important for freelancers",
-      "url": "https://www.youtube.com/watch?v=A84bznMx89A",
-      "thumbnail": "https://i.ytimg.com/vi/A84bznMx89A/mqdefault.jpg",
-      "author": "freeCodeCamp.org",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "数学计算机",
-      "description": "Why repeat business is so important for freelancers",
-      "published": 1776256163,
-      "published_str": "2026-04-15",
-      "embed_id": "A84bznMx89A",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1797416464.0011148
+  "_ts": 1797648373.033455
 }

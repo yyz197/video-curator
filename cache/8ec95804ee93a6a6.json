@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_UeBUkDmgCns",
+      "youtube_id": "UeBUkDmgCns",
+      "source": "youtube",
+      "title": "Why do we keep buying things in the hope they’ll fix how we feel? #theschooloflife",
+      "url": "https://www.youtube.com/watch?v=UeBUkDmgCns",
+      "thumbnail": "https://i.ytimg.com/vi/UeBUkDmgCns/mqdefault.jpg",
+      "author": "The School of Life",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "演讲思想",
+      "description": "Looking for a present that starts a conversation? The School of Life shop has books, card sets, games and gifts for the people in your life. Browse the full range through the link.\n\nhttps://shop.theschooloflife.com/ \n\r\nSOCIAL MEDIA \r\n\r\nFeel free to follow us at the links below: \r\nFacebook: https://w",
+      "published": 1797429626,
+      "published_str": "2026-12-16",
+      "embed_id": "UeBUkDmgCns",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_ebYWkiAg7IU",
       "youtube_id": "ebYWkiAg7IU",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_8NxTnsFdZak",
-      "youtube_id": "8NxTnsFdZak",
-      "source": "youtube",
-      "title": "The Superpower We Gain from Suffering",
-      "url": "https://www.youtube.com/watch?v=8NxTnsFdZak",
-      "thumbnail": "https://i.ytimg.com/vi/8NxTnsFdZak/mqdefault.jpg",
-      "author": "The School of Life",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "演讲思想",
-      "description": "Why do simple pleasures amplify with age? This film explores the psychology of appreciation and the value of lived experience. Learn to find joy in the mundane and rediscover wonder. #Mindfulness #Aging #Psychology #Happiness #Gratitude #Perspective\n\nEnjoying our YouTube videos? Get full access to a",
-      "published": 1766239225,
-      "published_str": "2025-12-20",
-      "embed_id": "8NxTnsFdZak",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1797416462.5109913
+  "_ts": 1797648371.9812698
 }

@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_1ejeOwhGnZI",
+      "youtube_id": "1ejeOwhGnZI",
+      "source": "youtube",
+      "title": "Jordan Howlett | Come Here and Cook: Stories and Recipes from a Life at the Table | Talks at Google",
+      "url": "https://www.youtube.com/watch?v=1ejeOwhGnZI",
+      "thumbnail": "https://i.ytimg.com/vi/1ejeOwhGnZI/mqdefault.jpg",
+      "author": "Talks at Google",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "演讲思想",
+      "description": "Content creator and food enthusiast Jordan Howlett—known to over 50 million followers as \"Jordan the Stallion\"—discusses his New York Times bestselling cookbook-memoir, \"Come Here and Cook: Stories and Recipes from a Life at the Table.\"\n\nSince going viral on TikTok for his fast-food secrets, Jordan ",
+      "published": 1797440413,
+      "published_str": "2026-12-16",
+      "embed_id": "1ejeOwhGnZI",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_onpX6zk1ksc",
       "youtube_id": "onpX6zk1ksc",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_gnVk6ztz6Bs",
-      "youtube_id": "gnVk6ztz6Bs",
-      "source": "youtube",
-      "title": "Eric Siegel | The AI Playbook | Talks at Google",
-      "url": "https://www.youtube.com/watch?v=gnVk6ztz6Bs",
-      "thumbnail": "https://i.ytimg.com/vi/gnVk6ztz6Bs/mqdefault.jpg",
-      "author": "Talks at Google",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "演讲思想",
-      "description": "Leading consultant and former Columbia University professor Eric Siegel discusses his book “The AI Playbook: Mastering the Rare Art of Machine Learning Deployment,” an explanation on how machine learning works and how to successfully operationalize it.\n\nIn \"The AI Playbook,\" Eric presents the gold-s",
-      "published": 1716739228,
-      "published_str": "2024-05-26",
-      "embed_id": "gnVk6ztz6Bs",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1797416462.729957
+  "_ts": 1797648371.6110919
 }
