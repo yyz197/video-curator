@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_Z3-cm9ugCbQ",
+      "youtube_id": "Z3-cm9ugCbQ",
+      "source": "youtube",
+      "title": "How the Chloroform Serial Killer Changed Forensics",
+      "url": "https://www.youtube.com/watch?v=Z3-cm9ugCbQ",
+      "thumbnail": "https://i.ytimg.com/vi/Z3-cm9ugCbQ/mqdefault.jpg",
+      "author": "SciShow",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "科学科普",
+      "description": "Check out The Poisoner's Handbook: Murder and the Birth of Forensic Medicine in Jazz Age New York by Deborah Blum at https://bookshop.org/lists/scishow-recommended-reading. This video was made possible by the Alfred P. Sloan Foundation. To learn more, head to https://sloan.org/programs/public-unders",
+      "published": 1797876035,
+      "published_str": "2026-12-21",
+      "embed_id": "Z3-cm9ugCbQ",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_Y9BXKvJU6yQ",
       "youtube_id": "Y9BXKvJU6yQ",
       "source": "youtube",
@@ -99,32 +124,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_87eqB4QvLGk",
-      "youtube_id": "87eqB4QvLGk",
-      "source": "youtube",
-      "title": "Forget GLP-1s, We Have Mushrooms",
-      "url": "https://www.youtube.com/watch?v=87eqB4QvLGk",
-      "thumbnail": "https://i.ytimg.com/vi/87eqB4QvLGk/mqdefault.jpg",
-      "author": "SciShow",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "科学科普",
-      "description": "Visit https://brilliant.org/scishow/ to get started with Brilliant’s tutor for free and get 20% off your annual premium subscription.\n\nTurkey tail mushrooms, a.k.a. Trametes versicolor, have been used in traditional medicine for thousands of years to treat a whole slew of conditions. You may also fi",
-      "published": 1797271219,
-      "published_str": "2026-12-14",
-      "embed_id": "87eqB4QvLGk",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1797648381.8749335
+  "_ts": 1797913659.3541667
 }

@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_GZLCbIE797s",
+      "youtube_id": "GZLCbIE797s",
+      "source": "youtube",
+      "title": "Friends build cliff village of solar homes dug into mountain. $0 heat bill",
+      "url": "https://www.youtube.com/watch?v=GZLCbIE797s",
+      "thumbnail": "https://i.ytimg.com/vi/GZLCbIE797s/mqdefault.jpg",
+      "author": "Kirsten Dirksen",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "创意设计",
+      "description": "This solar cliff village in New Mexico clings to a 45 degree incline that most people would call unbuildable. Six friends with a pickup and jackhammers built it cheaply in the 1990s, on land far from the power and water grids. About a dozen homes cling to this hillside above Taos, and the builders h",
+      "published": 1797815913,
+      "published_str": "2026-12-21",
+      "embed_id": "GZLCbIE797s",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_75odjxjEXYs",
       "youtube_id": "75odjxjEXYs",
       "source": "youtube",
@@ -99,32 +124,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_6bgwtFeJ1VQ",
-      "youtube_id": "6bgwtFeJ1VQ",
-      "source": "youtube",
-      "title": "Rock lover wanted underground home on cliffside. So he dug one into sandstone",
-      "url": "https://www.youtube.com/watch?v=6bgwtFeJ1VQ",
-      "thumbnail": "https://i.ytimg.com/vi/6bgwtFeJ1VQ/mqdefault.jpg",
-      "author": "Kirsten Dirksen",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "创意设计",
-      "description": "When Bruce Black Jr. was in high school, his father bought land with a sandstone cliff, met two out-of-work miners at a bar, and told them to keep blasting until his $20,000 ran out. They blasted rooms deep into the side of the mountain.\n\nBruce Sr. meant it as his office, but getting clients down to",
-      "published": 1794787918,
-      "published_str": "2026-11-16",
-      "embed_id": "6bgwtFeJ1VQ",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1797648384.402907
+  "_ts": 1797913662.0833778
 }

@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_wuKlZtYJzCA",
+      "youtube_id": "wuKlZtYJzCA",
+      "source": "youtube",
+      "title": "It Took 2 HELICOPTERS and 4 YEARS to make this video (U.S. Coast Guard) - Smarter Every Day 319",
+      "url": "https://www.youtube.com/watch?v=wuKlZtYJzCA",
+      "thumbnail": "https://i.ytimg.com/vi/wuKlZtYJzCA/mqdefault.jpg",
+      "author": "SmarterEveryDay",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "科学科普",
+      "description": "Get a sticker: Smarter Every Day on Patreon:\nhttp://www.patreon.com/smartereveryday\n\nClick here if you're interested in subscribing: http://bit.ly/Subscribe2SED\n\nSmarter Every Day On Instagram\nhttp://www.instagram.com/smartereveryday\n\nAmbiance, audio and musicy things by: Gordon McGladdery \nhttps://",
+      "published": 1797692487,
+      "published_str": "2026-12-19",
+      "embed_id": "wuKlZtYJzCA",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_J5xUnREwFhw",
       "youtube_id": "J5xUnREwFhw",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_k5MORochIDw",
-      "youtube_id": "k5MORochIDw",
-      "source": "youtube",
-      "title": "AK-47 vs Prince Rupert's Drop (at 223,000 FPS) - Smarter Every Day 170",
-      "url": "https://www.youtube.com/watch?v=k5MORochIDw",
-      "thumbnail": "https://i.ytimg.com/vi/k5MORochIDw/mqdefault.jpg",
-      "author": "SmarterEveryDay",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "科学科普",
-      "description": "Get a free Audio Book trial at http://www.audible.com/smarter\nPrince Rupert's Drop T-Shirts: http://bit.ly/PRD_Shirts \nMy Audible Book List: http://www.smartereveryday.com/audible ⇊ Click below for more links! ⇊\n\nTo see all my Prince Rupert's Drop Videos go to \nhttp://www.princerupertsdrop.com\n\nI sh",
-      "published": 1493585814,
-      "published_str": "2017-04-30",
-      "embed_id": "k5MORochIDw",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1797648369.471481
+  "_ts": 1797913643.0539653
 }

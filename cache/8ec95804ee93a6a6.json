@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_JcOjFeHWM7E",
+      "youtube_id": "JcOjFeHWM7E",
+      "source": "youtube",
+      "title": "How to Know Yourself #theschooloflife",
+      "url": "https://www.youtube.com/watch?v=JcOjFeHWM7E",
+      "thumbnail": "https://i.ytimg.com/vi/JcOjFeHWM7E/mqdefault.jpg",
+      "author": "The School of Life",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "演讲思想",
+      "description": "So much of what goes wrong in our lives, from the wrong jobs to the wrong partners, can be traced to a lack of self-knowledge. Our Self-Knowledge collection brings together two of our finest tools, Who Am I? and the Know Yourself Cards, to help you understand how your past has shaped your present an",
+      "published": 1797688821,
+      "published_str": "2026-12-19",
+      "embed_id": "JcOjFeHWM7E",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_UeBUkDmgCns",
       "youtube_id": "UeBUkDmgCns",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_BzKL9CCjOQk",
-      "youtube_id": "BzKL9CCjOQk",
-      "source": "youtube",
-      "title": "How Can We Cope With Feeling Sad or Lonely Around the Holidays? #theschooloflife",
-      "url": "https://www.youtube.com/watch?v=BzKL9CCjOQk",
-      "thumbnail": "https://i.ytimg.com/vi/BzKL9CCjOQk/mqdefault.jpg",
-      "author": "The School of Life",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "演讲思想",
-      "description": "Emotional Intelligence, Daily. Start now: https://www.theschooloflife.com/subscription/ \n\nGet weekly insights for better relationships, deeper self-knowledge, and inner calm straight to your inbox: https://www.theschooloflife.com/signup/",
-      "published": 1766584817,
-      "published_str": "2025-12-24",
-      "embed_id": "BzKL9CCjOQk",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1797648371.9812698
+  "_ts": 1797913646.7443225
 }

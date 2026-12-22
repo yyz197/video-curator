@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_JcOjFeHWM7E",
+      "youtube_id": "JcOjFeHWM7E",
+      "source": "youtube",
+      "title": "How to Know Yourself #theschooloflife",
+      "url": "https://www.youtube.com/watch?v=JcOjFeHWM7E",
+      "thumbnail": "https://i.ytimg.com/vi/JcOjFeHWM7E/mqdefault.jpg",
+      "author": "The School of Life",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "演讲思想",
+      "description": "So much of what goes wrong in our lives, from the wrong jobs to the wrong partners, can be traced to a lack of self-knowledge. Our Self-Knowledge collection brings together two of our finest tools, Who Am I? and the Know Yourself Cards, to help you understand how your past has shaped your present an",
+      "published": 1797688821,
+      "published_str": "2026-12-19",
+      "embed_id": "JcOjFeHWM7E",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_UeBUkDmgCns",
       "youtube_id": "UeBUkDmgCns",
       "source": "youtube",
@@ -99,32 +124,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_jeHKFoEG6VQ",
-      "youtube_id": "jeHKFoEG6VQ",
-      "source": "youtube",
-      "title": "Why Heartbroken People Make the Best Lovers",
-      "url": "https://www.youtube.com/watch?v=jeHKFoEG6VQ",
-      "thumbnail": "https://i.ytimg.com/vi/jeHKFoEG6VQ/mqdefault.jpg",
-      "author": "The School of Life",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "演讲思想",
-      "description": "When we hear a tragic dating story about an ex who betrayed or abandoned someone, our immediate reaction is pure sympathy. But there is another thought that should quietly cross our minds: this might be one of the most promising things we could ever learn about a potential partner. \nStart your free ",
-      "published": 1796565622,
-      "published_str": "2026-12-06",
-      "embed_id": "jeHKFoEG6VQ",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1797648382.4186375
+  "_ts": 1797913659.8932416
 }

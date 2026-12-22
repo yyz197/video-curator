@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_GZLCbIE797s",
+      "youtube_id": "GZLCbIE797s",
+      "source": "youtube",
+      "title": "Friends build cliff village of solar homes dug into mountain. $0 heat bill",
+      "url": "https://www.youtube.com/watch?v=GZLCbIE797s",
+      "thumbnail": "https://i.ytimg.com/vi/GZLCbIE797s/mqdefault.jpg",
+      "author": "Kirsten Dirksen",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "创意设计",
+      "description": "This solar cliff village in New Mexico clings to a 45 degree incline that most people would call unbuildable. Six friends with a pickup and jackhammers built it cheaply in the 1990s, on land far from the power and water grids. About a dozen homes cling to this hillside above Taos, and the builders h",
+      "published": 1797815913,
+      "published_str": "2026-12-21",
+      "embed_id": "GZLCbIE797s",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_75odjxjEXYs",
       "youtube_id": "75odjxjEXYs",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_CpzuYHdEgvc",
-      "youtube_id": "CpzuYHdEgvc",
-      "source": "youtube",
-      "title": "Turns empty lot into Pocket Neighborhood of 4 shotgun houses",
-      "url": "https://www.youtube.com/watch?v=CpzuYHdEgvc",
-      "thumbnail": "https://i.ytimg.com/vi/CpzuYHdEgvc/mqdefault.jpg",
-      "author": "Kirsten Dirksen",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "创意设计",
-      "description": "Just outside the historic downtown of Waco, Texas (Dr. Pepper was founded here in 1885), you normally find small bungalows drowned by large lots, but Cameron Bell has squeezed four narrow houses onto his quarter acre, creating a pocket neighborhood of unique homes (shotgun house and dogtrot house in",
-      "published": 1707073686,
-      "published_str": "2024-02-04",
-      "embed_id": "CpzuYHdEgvc",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1797648375.6490695
+  "_ts": 1797913652.5883334
 }

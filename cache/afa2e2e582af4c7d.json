@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_Z3-cm9ugCbQ",
+      "youtube_id": "Z3-cm9ugCbQ",
+      "source": "youtube",
+      "title": "How the Chloroform Serial Killer Changed Forensics",
+      "url": "https://www.youtube.com/watch?v=Z3-cm9ugCbQ",
+      "thumbnail": "https://i.ytimg.com/vi/Z3-cm9ugCbQ/mqdefault.jpg",
+      "author": "SciShow",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "科学科普",
+      "description": "Check out The Poisoner's Handbook: Murder and the Birth of Forensic Medicine in Jazz Age New York by Deborah Blum at https://bookshop.org/lists/scishow-recommended-reading. This video was made possible by the Alfred P. Sloan Foundation. To learn more, head to https://sloan.org/programs/public-unders",
+      "published": 1797876035,
+      "published_str": "2026-12-21",
+      "embed_id": "Z3-cm9ugCbQ",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_Y9BXKvJU6yQ",
       "youtube_id": "Y9BXKvJU6yQ",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_8dMnyKip1wE",
-      "youtube_id": "8dMnyKip1wE",
-      "source": "youtube",
-      "title": "What's In Those Gas Station Drugs?",
-      "url": "https://www.youtube.com/watch?v=8dMnyKip1wE",
-      "thumbnail": "https://i.ytimg.com/vi/8dMnyKip1wE/mqdefault.jpg",
-      "author": "SciShow",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "科学科普",
-      "description": "Kratom, tianeptine, phenibut, synthetic THC, and tadalafil may seem harmless since you can buy them at your local gas station. But sometimes the consequences are deadly.\n\nHosted by: Savannah Geary (they/them)\n----------\nSupport us for $8/month on Patreon and keep SciShow going!\nhttps://www.patreon.c",
-      "published": 1776704400,
-      "published_str": "2026-04-20",
-      "embed_id": "8dMnyKip1wE",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1797648369.9707892
+  "_ts": 1797913643.3244362
 }

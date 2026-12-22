@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_wuKlZtYJzCA",
+      "youtube_id": "wuKlZtYJzCA",
+      "source": "youtube",
+      "title": "It Took 2 HELICOPTERS and 4 YEARS to make this video (U.S. Coast Guard) - Smarter Every Day 319",
+      "url": "https://www.youtube.com/watch?v=wuKlZtYJzCA",
+      "thumbnail": "https://i.ytimg.com/vi/wuKlZtYJzCA/mqdefault.jpg",
+      "author": "SmarterEveryDay",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "科学科普",
+      "description": "Get a sticker: Smarter Every Day on Patreon:\nhttp://www.patreon.com/smartereveryday\n\nClick here if you're interested in subscribing: http://bit.ly/Subscribe2SED\n\nSmarter Every Day On Instagram\nhttp://www.instagram.com/smartereveryday\n\nAmbiance, audio and musicy things by: Gordon McGladdery \nhttps://",
+      "published": 1797692487,
+      "published_str": "2026-12-19",
+      "embed_id": "wuKlZtYJzCA",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_J5xUnREwFhw",
       "youtube_id": "J5xUnREwFhw",
       "source": "youtube",
@@ -99,32 +124,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_WtQ64nSbdY4",
-      "youtube_id": "WtQ64nSbdY4",
-      "source": "youtube",
-      "title": "What Everyone Sees... But I Don't (The Johari Window) - Smarter Every Day 314",
-      "url": "https://www.youtube.com/watch?v=WtQ64nSbdY4",
-      "thumbnail": "https://i.ytimg.com/vi/WtQ64nSbdY4/mqdefault.jpg",
-      "author": "SmarterEveryDay",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "科学科普",
-      "description": "A big thanks to KiwiCo for sponsoring this video! And sending me a rocket! Gift curiosity to kids by clicking here 👉 https://kiwico.com/smarter 👈\nClick here if you're interested in subscribing: http://bit.ly/Subscribe2SED\n\nPrintable Johari Window:\nhttps://www.patreon.com/posts/printable-johari-15535",
-      "published": 1775916994,
-      "published_str": "2026-04-11",
-      "embed_id": "WtQ64nSbdY4",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1797648381.7550135
+  "_ts": 1797913659.2714643
 }
