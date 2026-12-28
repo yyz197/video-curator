@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_S0KgA3F58ro",
+      "youtube_id": "S0KgA3F58ro",
+      "source": "youtube",
+      "title": "Oldtimer left Long Island for ghost town, built family-of-8 adobe homestead",
+      "url": "https://www.youtube.com/watch?v=S0KgA3F58ro",
+      "thumbnail": "https://i.ytimg.com/vi/S0KgA3F58ro/mqdefault.jpg",
+      "author": "Kirsten Dirksen",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "创意设计",
+      "description": "Todd Brown dropped out of 11th grade on Long Island, went to Woodstock, and caught a ride out west.\n\nIn 1970, he reached Cerrillos, New Mexico, a mining town that had been mostly abandoned since around 1910. He was 17, and things looked to him like a blank canvas; he could make things happen if he j",
+      "published": 1798414196,
+      "published_str": "2026-12-27",
+      "embed_id": "S0KgA3F58ro",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_GZLCbIE797s",
       "youtube_id": "GZLCbIE797s",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_hf0L3blkNA4",
-      "youtube_id": "hf0L3blkNA4",
-      "source": "youtube",
-      "title": "Living car-free in the Arizona desert: inside Culdesac Tempe (full walkthru)",
-      "url": "https://www.youtube.com/watch?v=hf0L3blkNA4",
-      "thumbnail": "https://i.ytimg.com/vi/hf0L3blkNA4/mqdefault.jpg",
-      "author": "Kirsten Dirksen",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "创意设计",
-      "description": "Just outside sprawling Phoenix, a car-free neighborhood built from scratch has gone up, the first one of its kind in the US. Modeled after walkable villages of yesteryear, Culdesac Tempe sits next to a light rail stop and has its own grocery store, restaurant, coffee shop, used clothing store, gym, ",
-      "published": 1707680588,
-      "published_str": "2024-02-11",
-      "embed_id": "hf0L3blkNA4",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1798169351.2249897
+  "_ts": 1798428548.609428
 }

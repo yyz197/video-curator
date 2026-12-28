@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_S0KgA3F58ro",
+      "youtube_id": "S0KgA3F58ro",
+      "source": "youtube",
+      "title": "Oldtimer left Long Island for ghost town, built family-of-8 adobe homestead",
+      "url": "https://www.youtube.com/watch?v=S0KgA3F58ro",
+      "thumbnail": "https://i.ytimg.com/vi/S0KgA3F58ro/mqdefault.jpg",
+      "author": "Kirsten Dirksen",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "创意设计",
+      "description": "Todd Brown dropped out of 11th grade on Long Island, went to Woodstock, and caught a ride out west.\n\nIn 1970, he reached Cerrillos, New Mexico, a mining town that had been mostly abandoned since around 1910. He was 17, and things looked to him like a blank canvas; he could make things happen if he j",
+      "published": 1798414196,
+      "published_str": "2026-12-27",
+      "embed_id": "S0KgA3F58ro",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_GZLCbIE797s",
       "youtube_id": "GZLCbIE797s",
       "source": "youtube",
@@ -99,32 +124,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_PuDNSInJsH0",
-      "youtube_id": "PuDNSInJsH0",
-      "source": "youtube",
-      "title": "Bananas in the snow: Rocky Mountain greenhouse home has no heating system",
-      "url": "https://www.youtube.com/watch?v=PuDNSInJsH0",
-      "thumbnail": "https://i.ytimg.com/vi/PuDNSInJsH0/mqdefault.jpg",
-      "author": "Kirsten Dirksen",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "创意设计",
-      "description": "At 7,200 feet in the Colorado Rockies, where temperatures have dropped to -47°F and one winter brought 39 days of unbroken cloud, Amory and Judy Lovins grow bananas indoors with no furnace, no air conditioning, and not even a wood stove. Even when it falls far below zero outside, the house never dro",
-      "published": 1795391447,
-      "published_str": "2026-11-22",
-      "embed_id": "PuDNSInJsH0",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1798169360.5660896
+  "_ts": 1798428556.2890527
 }
