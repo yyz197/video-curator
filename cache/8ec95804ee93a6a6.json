@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_MrYPT9ijszE",
+      "youtube_id": "MrYPT9ijszE",
+      "source": "youtube",
+      "title": "How to Spend Several Days with Your Parents Without Turning Back into a Teenagers?",
+      "url": "https://www.youtube.com/watch?v=MrYPT9ijszE",
+      "thumbnail": "https://i.ytimg.com/vi/MrYPT9ijszE/mqdefault.jpg",
+      "author": "The School of Life",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "演讲思想",
+      "description": "Looking for a present that starts a conversation? The School of Life shop has books, card sets, games and gifts for the people in your life. Browse the full range through the link. \nhttps://shop.theschooloflife.com/",
+      "published": 1798639215,
+      "published_str": "2026-12-30",
+      "embed_id": "MrYPT9ijszE",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_e51gawxgAt0",
       "youtube_id": "e51gawxgAt0",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_L-cohy_MRjM",
-      "youtube_id": "L-cohy_MRjM",
-      "source": "youtube",
-      "title": "Why Do We Lose Our Curiosity — and How Can We Get It Back?",
-      "url": "https://www.youtube.com/watch?v=L-cohy_MRjM",
-      "thumbnail": "https://i.ytimg.com/vi/L-cohy_MRjM/mqdefault.jpg",
-      "author": "The School of Life",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "演讲思想",
-      "description": "Emotional Intelligence, Daily. Start now: https://www.theschooloflife.com/subscription/ \n\nGet weekly insights for better relationships, deeper self-knowledge, and inner calm straight to your inbox: https://www.theschooloflife.com/signup/",
-      "published": 1767139223,
-      "published_str": "2025-12-31",
-      "embed_id": "L-cohy_MRjM",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1798428543.0883102
+  "_ts": 1798689390.301522
 }

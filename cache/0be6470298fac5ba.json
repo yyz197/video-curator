@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_cWKI8kox02I",
+      "youtube_id": "cWKI8kox02I",
+      "source": "youtube",
+      "title": "Blind Ranking Numbers (Steven Strogatz)",
+      "url": "https://www.youtube.com/watch?v=cWKI8kox02I",
+      "thumbnail": "https://i.ytimg.com/vi/cWKI8kox02I/mqdefault.jpg",
+      "author": "Numberphile",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "数学计算机",
+      "description": "Mathematician and math communicator Steven Strogatz goes into the challenge with great expectations. More links & stuff in full description below ↓↓↓\n\nMore Rankings: https://www.youtube.com/playlist?list=PLamfj2wpJxmo\n\nMore from Steven including his new book Big Math: https://www.stevenstrogatz.com/",
+      "published": 1798646082,
+      "published_str": "2026-12-30",
+      "embed_id": "cWKI8kox02I",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_71h5lav3Gss",
       "youtube_id": "71h5lav3Gss",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_nlm07asSU0c",
-      "youtube_id": "nlm07asSU0c",
-      "source": "youtube",
-      "title": "The Beautiful Math of Snakes and Ladders - Numberphile",
-      "url": "https://www.youtube.com/watch?v=nlm07asSU0c",
-      "thumbnail": "https://i.ytimg.com/vi/nlm07asSU0c/mqdefault.jpg",
-      "author": "Numberphile",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "数学计算机",
-      "description": "Featuring Marcus du Sautoy. Book details below. The game is also widely known as Chutes & Ladders. More links & stuff in full description below ↓↓↓\n\nAround the World in Eighty Games (Amazon): https://amzn.to/3snW2bD\nMore about the book: https://www.simonyi.ox.ac.uk/books/around-the-world-in-80-games",
-      "published": 1698853076,
-      "published_str": "2023-11-01",
-      "embed_id": "nlm07asSU0c",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1798428543.8695996
+  "_ts": 1798689391.4140778
 }

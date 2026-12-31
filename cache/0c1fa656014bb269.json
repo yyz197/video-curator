@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_cWKI8kox02I",
+      "youtube_id": "cWKI8kox02I",
+      "source": "youtube",
+      "title": "Blind Ranking Numbers (Steven Strogatz)",
+      "url": "https://www.youtube.com/watch?v=cWKI8kox02I",
+      "thumbnail": "https://i.ytimg.com/vi/cWKI8kox02I/mqdefault.jpg",
+      "author": "Numberphile",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "数学计算机",
+      "description": "Mathematician and math communicator Steven Strogatz goes into the challenge with great expectations. More links & stuff in full description below ↓↓↓\n\nMore Rankings: https://www.youtube.com/playlist?list=PLamfj2wpJxmo\n\nMore from Steven including his new book Big Math: https://www.stevenstrogatz.com/",
+      "published": 1798646082,
+      "published_str": "2026-12-30",
+      "embed_id": "cWKI8kox02I",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_71h5lav3Gss",
       "youtube_id": "71h5lav3Gss",
       "source": "youtube",
@@ -99,32 +124,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_mOwEPoZfSpA",
-      "youtube_id": "mOwEPoZfSpA",
-      "source": "youtube",
-      "title": "Blind Ranking Numbers (Simon Singh) - Numberphile",
-      "url": "https://www.youtube.com/watch?v=mOwEPoZfSpA",
-      "thumbnail": "https://i.ytimg.com/vi/mOwEPoZfSpA/mqdefault.jpg",
-      "author": "Numberphile",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "数学计算机",
-      "description": "Author and maths campaigner Simon Singh takes the challenge. More links & stuff in full description below ↓↓↓\n\nMore Rankings: https://www.youtube.com/playlist?list=PLamfj2wpJxmo\n\nMore Singh videos: https://www.youtube.com/playlist?list=PLt5AfwLFPxWKud-hE7nPWDOxetUjunE2F\n\nPatreon: http://www.patreon.",
-      "published": 1796637423,
-      "published_str": "2026-12-07",
-      "embed_id": "mOwEPoZfSpA",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1798428554.0125787
+  "_ts": 1798689399.2420895
 }

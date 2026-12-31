@@ -1,6 +1,31 @@
 {
   "videos": [
     {
+      "id": "youtube_3ENWTiXvEiI",
+      "youtube_id": "3ENWTiXvEiI",
+      "source": "youtube",
+      "title": "Music to Code by? (Soundcheck Question 2026) - Computerphile",
+      "url": "https://www.youtube.com/watch?v=3ENWTiXvEiI",
+      "thumbnail": "https://i.ytimg.com/vi/3ENWTiXvEiI/mqdefault.jpg",
+      "author": "Computerphile",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "数学计算机",
+      "description": "We asked all the Computerphile contributors the same sound-check question in 2026 - if you're coding, what do you listen to?\n\nContributors:\nJohn Wickerson\nAlly Donaldson\nAyse Kucukyilmaz\nDave Fowler\nAlex Schuckert\nEleanor Crane\nDavid Kelly\nJulian Onions\nSteven Murdoch\nTim Muller\nLaurie Tratt\nMike Po",
+      "published": 1798552818,
+      "published_str": "2026-12-29",
+      "embed_id": "3ENWTiXvEiI",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_EDdq_dva6Mo",
       "youtube_id": "EDdq_dva6Mo",
       "source": "youtube",
@@ -3724,32 +3749,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_nhXevKMm3JI",
-      "youtube_id": "nhXevKMm3JI",
-      "source": "youtube",
-      "title": "How CPUs Do Math(s) - Computerphile",
-      "url": "https://www.youtube.com/watch?v=nhXevKMm3JI",
-      "thumbnail": "https://i.ytimg.com/vi/nhXevKMm3JI/mqdefault.jpg",
-      "author": "Computerphile",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "数学计算机",
-      "description": "Matt Godbolt continues the story of the CPU and explains how machines do addition\n\n\nhttps://www.facebook.com/computerphile\nhttps://twitter.com/computer_phile\n\nThis video was filmed and edited by Sean Riley.\n\nComputer Science at the University of Nottingham: https://bit.ly/nottscomputer\n\nComputerphil",
-      "published": 1706025811,
-      "published_str": "2024-01-23",
-      "embed_id": "nhXevKMm3JI",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1798428544.1968353
+  "_ts": 1798689391.581614
 }
