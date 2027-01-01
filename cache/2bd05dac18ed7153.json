@@ -1,10 +1,35 @@
 {
   "videos": [
     {
+      "id": "youtube_LLbUsfJc8nY",
+      "youtube_id": "LLbUsfJc8nY",
+      "source": "youtube",
+      "title": "I'm deleting this video in 48 hours",
+      "url": "https://www.youtube.com/watch?v=LLbUsfJc8nY",
+      "thumbnail": "https://i.ytimg.com/vi/LLbUsfJc8nY/mqdefault.jpg",
+      "author": "Ali Abdaal",
+      "duration": "",
+      "duration_seconds": 0,
+      "duration_badge": "",
+      "views": "",
+      "views_raw": 0,
+      "danmaku": "",
+      "likes": "",
+      "likes_raw": 0,
+      "category": "经济商业",
+      "description": "🔥 Spark 2027: my free annual productivity summit, live on 2-3 January. Reserve your free spot 👉 https://go.aliabdaal.com/spark27-shorts\n\n🧠 Superfocus: Our Ultimate Productivity System for People with More Ambition than Time → https://superfocus.me/?utm_source=youtube&utm_medium=organic_social&utm_ca",
+      "published": 1798711231,
+      "published_str": "2026-12-31",
+      "embed_id": "LLbUsfJc8nY",
+      "embed_src": "youtube",
+      "summary": null,
+      "favorited": false
+    },
+    {
       "id": "youtube_Ecujvo0DxQQ",
       "youtube_id": "Ecujvo0DxQQ",
       "source": "youtube",
-      "title": "Deleting this video in 58 hours...",
+      "title": "Deleting this video in 44 hours...",
       "url": "https://www.youtube.com/watch?v=Ecujvo0DxQQ",
       "thumbnail": "https://i.ytimg.com/vi/Ecujvo0DxQQ/mqdefault.jpg",
       "author": "Ali Abdaal",
@@ -99,32 +124,7 @@
       "embed_src": "youtube",
       "summary": null,
       "favorited": false
-    },
-    {
-      "id": "youtube_rge7ggFAO88",
-      "youtube_id": "rge7ggFAO88",
-      "source": "youtube",
-      "title": "Achieving Your Goals Is Hard Until You Build Systems Like This",
-      "url": "https://www.youtube.com/watch?v=rge7ggFAO88",
-      "thumbnail": "https://i.ytimg.com/vi/rge7ggFAO88/mqdefault.jpg",
-      "author": "Ali Abdaal",
-      "duration": "",
-      "duration_seconds": 0,
-      "duration_badge": "",
-      "views": "",
-      "views_raw": 0,
-      "danmaku": "",
-      "likes": "",
-      "likes_raw": 0,
-      "category": "经济商业",
-      "description": "Try Lovable, the software creation tool for building real websites and apps: https://link.lovable.dev/8gZvrv8\n\n🔥 Sign up to Spark 2027 - my FREE productivity summit 👉 https://go.aliabdaal.com/spark27-3months-desc\n\n🧠 Superfocus: Our Ultimate Productivity System for People with More Ambition than Time",
-      "published": 1798290017,
-      "published_str": "2026-12-26",
-      "embed_id": "rge7ggFAO88",
-      "embed_src": "youtube",
-      "summary": null,
-      "favorited": false
     }
   ],
-  "_ts": 1798689400.2324786
+  "_ts": 1798776585.3285189
 }
